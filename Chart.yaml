@@ -1,0 +1,7 @@
+apiVersion: v2
+name: 3tier-app
+description: production-grade 3-Tier Task Manager Helm Chart
+type: application
+version: "0.10"
+appVersion: "1.0.0"
+

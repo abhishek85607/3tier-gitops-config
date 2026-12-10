@@ -1,0 +1,27 @@
+namespace: task-app
+
+database:
+  image: postgres:15-alpine
+  storage: 1Gi
+  dbName: taskdb
+  user: postgres
+  password: postgres123
+
+backend:
+  image: ghcr.io/abhishek85607/3tier-backend:latest
+  pullPolicy: Always
+  replicas: 2
+  port: 5000
+
+
+frontend:
+  image: ghcr.io/abhishek85607/3tier-frontend:latest
+  pullPolicy: Always
+  replicas: 2
+  port: 80
+
+
+ingress:
+  enabled: true
+  className: nginx
+  host: " " # direct run on EC2 public IP
