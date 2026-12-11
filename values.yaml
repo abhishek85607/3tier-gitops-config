@@ -15,7 +15,7 @@ backend:
 
 
 frontend:
-  image: ghcr.io/abhishek85607/3tier-app-frontend:latest
+  image: ghcr.io/abhishek85607/3tier-app-frontend:c1ee06e
   pullPolicy: Always
   replicas: 2
   port: 80
