@@ -8,7 +8,7 @@ database:
   password: postgres123
 
 backend:
-  image: ghcr.io/abhishek85607/3tier-backend:latest
+  image: ghcr.io/abhishek85607/3tier-backend:c1ee06e
   pullPolicy: Always
   replicas: 2
   port: 5000
